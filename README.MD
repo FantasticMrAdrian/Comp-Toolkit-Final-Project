@@ -14,9 +14,10 @@ When running a respirometry set-up, it is encouraged to run a three-part trial s
 - Both pre- and post-blank runs capture any background microbial respiration
 
 
-
-
 These are also separately provided as raw and calculated (abbr. as calc by Loligo) CSV files, and ar3 documents per each chamber. As you run multiple respirometry chambers at the same time, the amount of files in your folder become overly abundant (Figure 1; ar3 files are not shown). For the purpose of this code, an example folder containing only the calcualted csv files are provided (Figure 2), although I recommend keeping both the raw, calculated, and ar3 data the Loligo Systems provides you in the same folder as shown Figure 1. 
+
+These are also separately provided as raw and calculated (abbr. as calc by Loligo) CSV files, and ar3 documents for each chamber. As you run multiple respirometry chambers at the same time, the amount of files in your folder become overly abundant (Figure 1; ar3 files are not shown). For the purpose of this code, an example folder containing only the calcualted csv files are provided (Figure 2), although I recommend keeping both the raw, calculated, and ar3 data the Loligo Systems provides you in the same folder as shown Figure 1. 
+
 
 ### Figure 1
 ![all files example](figure1.png)
@@ -28,6 +29,8 @@ To begin, all the Loligo CSV files should be kept in one folder; this will be th
 
 ### **Output**
 The final output file for this code will be a csv file that containts the aggregated respirometry input files into 9 distinct columns (example of code down below). Throughout the code are provided annotations to help with reproducibility. 
+
+The final output file for this code will be a CSV file that contains the aggregated respirometry input files in 9 distinct columns (example of code down below). Throughout the code are provided annotations to help with reproducibility. 
 
 4. Select the columns for the final CSV
 final_data = final_data[
