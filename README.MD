@@ -19,9 +19,9 @@ When running a respirometry set-up, it is encouraged to run a three-part trial s
 These are also separately provided as raw and calculated (abbr. as calc by Loligo) CSV files, and ar3 documents for each chamber. As you run multiple respirometry chambers at the same time, the amount of files in your folder become overly abundant (Figure 1; ar3 files are not shown). For the purpose of this code, an example folder containing only the calcualted csv files are provided (Figure 2), although I recommend keeping both the raw, calculated, and ar3 data the Loligo Systems provides you in the same folder as shown Figure 1. 
 
 ### Figure 1
-![all files example](allfiles-example.png)
+![all files example](figure1.png)
 ### Figure 2
-![resp file setup](filesetup.png)
+![resp file setup](figure2.png)
 
 
 To begin, all the Loligo CSV files should be kept in one folder; this will be the input for the code. By default, the file names only contain the project name and chamber number, so for this code it is important to rename which of the three-trial runs are the actual trial (idenitfied as solely chamber), pre blank, and post (Figure 2). From here, the code will identify all the files ending in .csv by using glob and separate the actual, pre blank, and post chamber trials from eachother. 
