@@ -9,6 +9,9 @@ For this code to work, three packages must be installed: glob, os, and pandas as
 
 
 ### **Input and Usage**
+The Python script is designed to be executed within a Jupyter Notebook, but the provided code block can be used to run the script as a standalone Python file from the command line. 
+
+
 When running a respirometry set-up, it is encouraged to run a three-part trial sequence: pre-blank, the actual trial, and post-blank. 
 - The actual trial captures the oxygen consumption of the organism within the chamber.
 - Both pre- and post-blank runs capture any background microbial respiration
