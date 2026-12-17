@@ -35,7 +35,7 @@ git clone https://github.com/FantasticMrAdrian/Comp-Toolkit-Final-Project.git
 **2. Navigate to the project directory:**
 cd Comp-Toolkit-Final-Project
 
-**3. Install the required packages for this script: glob, os, and pandas as pd**
+**3. Install the required packages for this script:** glob, os, and pandas as pd
 
 **4. Run the script:**
 python3 RespFileGather.py
