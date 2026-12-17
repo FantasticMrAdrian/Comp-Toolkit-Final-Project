@@ -26,7 +26,7 @@ These are also separately provided as raw and calculated (abbr. as calc by Lolig
 
 To begin, all the Loligo CSV files should be kept in one folder; this will be the input for the code. By default, the file names only contain the project name and chamber number, so for this code it is important to rename the three-trial runs as the actual trial (identified solely by chamber), pre-blank, and post (Figure 2). From here, the code will identify all the files ending in .csv by using glob and separate the actual, pre-blank, and post chamber trials from each other. 
 
-**IMPORTANT**
+**IMPORTANT:**
 The Python script can be executed within a Jupyter Notebook (ipynb). However, I have also included a Python file (.py). If you intend to execute the script directly from the command line using Python3, do as follows:
 
 **1. Clone the Repository:**
