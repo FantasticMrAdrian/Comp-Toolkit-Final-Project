@@ -15,9 +15,6 @@ When running a respirometry set-up, it is encouraged to run a three-part trial s
 
 These are also separately provided as raw and calculated (abbr. as calc by Loligo) CSV files, and ar3 documents per chamber. As you run multiple respirometry chambers at the same time, the number of files in your folder becomes overly abundant (Figure 1; ar3 files are not shown). For the purpose of this code, an example folder containing only the calculated CSV files are provided (Figure 2), although I recommend keeping both the raw, calculated, and ar3 data that Loligo Systems provides you in the same folder as shown Figure 1. 
 
-These are also separately provided as raw and calculated (abbr. as calc by Loligo) CSV files, and ar3 documents for each chamber. As you run multiple respirometry chambers at the same time, the number of files in your folder becomes overly abundant (Figure 1; ar3 files are not shown). For the purpose of this code, an example folder (FR-06232026) containing only the calculated CSV files are provided (Figure 2), although I recommend keeping both the raw, calculated, and ar3 data the Loligo Systems provides you in the same folder as shown Figure 1. 
-
-
 ### Figure 1
 ![all files example](figure1.png)
 ### Figure 2
