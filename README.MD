@@ -42,7 +42,6 @@ python3 RespFileGather.py
 ### **Output**
 The final output file for this code will be a CSV file that contains the aggregated respirometry input files in 9 distinct columns (example of code below). Throughout the code are provided annotations to help with reproducibility. 
 
-The final output file for this code will be a CSV file that contains the aggregated respirometry input files in 9 distinct columns (example of code down below). Throughout the code, annotations are provided to help with reproducibility. 
 
 4. Select the columns for the final CSV
 final_data = final_data[
